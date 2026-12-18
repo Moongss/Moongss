@@ -10,9 +10,9 @@
 - Sunrin Internet High School, Department of Software
 
 ### Awards
-- **2026 ACM-ICPC Asia Yunlin Regional Programming Contest - Bronze Medalist**
+- 2026 ACM-ICPC Asia Yunlin Regional Programming Contest - Bronze Medalist
 - **2026 ACM-ICPC Asia Pacific Championship in Taoyuan - Honorable Mention**
-- **2025 ACM-ICPC Asia Taichung Regional Programming Contest - Silver Medalist**
+- 2025 ACM-ICPC Asia Taichung Regional Programming Contest - Silver Medalist
 - 2025 SSU Programming Contest Solved Code Festival - 1st Place
 - 2025 SSU CSE Software Contest (On&Off) - 2nd Place
 - 2024 SSU Programming Contest SCON - 3rd Place
